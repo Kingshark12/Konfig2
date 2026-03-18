@@ -1,0 +1,2 @@
+# Konfig2
+Test
